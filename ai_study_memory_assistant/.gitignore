@@ -1,0 +1,11 @@
+.env
+data
+__pycache__
+
+#venv
+.venv
+venv/
+env/
+
+#requirements.txt
+.requirements.txt
